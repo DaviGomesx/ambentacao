@@ -14,6 +14,6 @@ app.get('/', (req, res) => {
 //Rota de teste para verificar se a API está funcionando
 
 app.listen(port,() => {
-    console.log(`servidor rodando na porta http://localhost:${port}`);
+    console.log('servidor rodando na porta http://localhost:${port}');
 })
 //inicializa o servidor na porta definida
